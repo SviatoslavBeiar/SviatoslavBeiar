@@ -17,7 +17,7 @@
   <details>
     <summary><code>✨</code></summary>
     <br>
-    <img src="./art.svg" alt="Dot Art" />
+    <img src="https://raw.githubusercontent.com/SviatoslavBeiar/SviatoslavBeiar/main/art.svg" alt="Dot Art" />
   </details>
 
   <br>
