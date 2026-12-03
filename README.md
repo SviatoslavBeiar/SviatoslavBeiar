@@ -3,9 +3,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:7F52FF&height=120&section=header&animation=twinkling" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=1000&color=36BCF7&center=true&vCenter=true&repeat=false&width=650&height=70&lines=%E2%9C%A8+helloworld(%22print%22)+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=3500&color=36BCF7&center=true&vCenter=true&width=650&height=70&lines=%E2%9C%A8+helloworld(%22print%22)+%E2%9C%A8" alt="Typing SVG" />
   </a>
-
 
   <details>
     <summary><code>✨</code></summary>
