@@ -1,0 +1,62 @@
+<svg width="340" height="235" viewBox="0 0 340 235" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#36BCF7" />
+      <stop offset="100%" stop-color="#7F52FF" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .dot-art {
+      font-family: "Fira Code", "JetBrains Mono", Consolas, monospace;
+      font-size: 16px;
+      fill: url(#neonGrad);
+      animation: slideAndFloat 4s ease-in-out infinite, pulseGlow 2.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes slideAndFloat {
+      0% {
+        opacity: 0;
+        transform: translate(-35px, 6px);
+      }
+      20% {
+        opacity: 1;
+        transform: translate(0px, 0px);
+      }
+      50% {
+        opacity: 1;
+        transform: translate(0px, -6px);
+      }
+      80% {
+        opacity: 1;
+        transform: translate(0px, 0px);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(35px, 6px);
+      }
+    }
+
+    @keyframes pulseGlow {
+      from {
+        filter: drop-shadow(0 0 2px #36BCF7);
+      }
+      to {
+        filter: drop-shadow(0 0 9px #7F52FF);
+      }
+    }
+  </style>
+
+  <text x="170" y="34" text-anchor="middle" xml:space="preserve" class="dot-art">
+    <tspan x="170" dy="0">⠀⢀⣴⣿⣦⠀⠀⠀⠀⠀⠀⣴⣿⣦⡀⠀</tspan>
+    <tspan x="170" dy="19">⠀⢸⣿⣿⣿⣷⣄⠀⠀⣠⣾⣿⣿⣿⡇⠀</tspan>
+    <tspan x="170" dy="19">⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀</tspan>
+    <tspan x="170" dy="19">⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄</tspan>
+    <tspan x="170" dy="19">⢸⣿⣿⡿⠛⠻⣿⣿⣿⣿⠟⠛⢿⣿⣿⡇</tspan>
+    <tspan x="170" dy="19">⢸⣿⣿⡇⠀⠀⢸⣿⣿⡇⠀⠀⢸⣿⣿⡇</tspan>
+    <tspan x="170" dy="19">⢸⣿⣿⣷⣤⣤⣾⣿⣿⣷⣤⣤⣾⣿⣿⡇</tspan>
+    <tspan x="170" dy="19">⠸⣿⣿⣿⣿⣿⣿⠿⠿⣿⣿⣿⣿⣿⣿⠇</tspan>
+    <tspan x="170" dy="19">⠀⠹⣿⣿⣿⣿⣷⣤⣤⣾⣿⣿⣿⣿⠏⠀</tspan>
+    <tspan x="170" dy="19">⠀⠀⠈⠛⠿⣿⣿⣿⣿⣿⣿⠿⠛⠁⠀⠀</tspan>
+  </text>
+</svg>
