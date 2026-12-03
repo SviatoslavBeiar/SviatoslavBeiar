@@ -9,7 +9,7 @@
   <details>
     <summary><code>✨</code></summary>
     <br>
-    <img src="https://raw.githubusercontent.com/SviatoslavBeiar/SviatoslavBeiar/main/art.svg?v=2" alt="Dot Art" />
+    <img src="https://raw.githubusercontent.com/SviatoslavBeiar/SviatoslavBeiar/main/art1.svg?v=2" alt="Dot Art" />
   </details>
 
   <br>
